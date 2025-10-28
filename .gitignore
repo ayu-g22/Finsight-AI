@@ -1,0 +1,43 @@
+
+---
+
+## 🧹 **.gitignore**
+
+```gitignore
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+.env
+venv/
+data/
+
+# FastAPI
+*.log
+
+# Node / React
+node_modules/
+dist/
+build/
+*.log
+.env.local
+.env.development
+.env.production
+
+# Office Add-in
+~$*.xls*
+*.tmp
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+*.swp

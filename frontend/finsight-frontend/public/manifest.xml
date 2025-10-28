@@ -1,0 +1,15 @@
+<OfficeApp xmlns="http://schemas.microsoft.com/office/appforoffice/1.1"
+           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           xsi:type="TaskPaneApp">
+  <Id>finsight-ai</Id>
+  <Version>1.0.0.0</Version>
+  <ProviderName>Ayush Gupta</ProviderName>
+  <DisplayName>FinSight AI</DisplayName>
+  <Description>AI Assistant for Excel financial analysis</Description>
+  <Hosts>
+    <Host Name="Workbook" />
+  </Hosts>
+  <DefaultSettings>
+    <SourceLocation DefaultValue="https://localhost:5173/taskpane.html" />
+  </DefaultSettings>
+</OfficeApp>
